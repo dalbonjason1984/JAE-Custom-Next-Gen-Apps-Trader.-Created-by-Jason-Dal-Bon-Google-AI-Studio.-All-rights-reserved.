@@ -1,0 +1,6 @@
+{
+  "name": "JAE Studio OS",
+  "description": "Consola maestra de arquitectura, orquestación multi-IA, automatizaciones, suite comercial y activación del ecosistema JAE Custom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
